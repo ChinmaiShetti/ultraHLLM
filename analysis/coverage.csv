@@ -1,0 +1,11 @@
+stage,target_percent,minimum_types,covered_tokens
+initial,10,34,95164
+initial,25,469,236989
+initial,50,5136,473807
+initial,90,153111,852837
+initial,95,200491,900217
+clean,10,22,78427
+clean,25,308,193032
+clean,50,3249,386050
+clean,90,87464,694841
+clean,95,126066,733443
